@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitPro Studio | Trainers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🏋️ FitPro Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="trainers.html">Trainers</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container py-5">
+    <h2 class="text-center mb-4">Meet Our Trainers</h2>
+    <div class="row g-4">
+
+      <!-- Trainer 1 -->
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdqKKits2L3B-Tecp-kKzmdzrtBL50181rMg&s" 
+               class="card-img-top" alt="Trainer 1">
+          <div class="card-body">
+            <h5 class="card-title">Alex Tan</h5>
+            <p class="card-text">Certified Yoga Instructor with 5 years of experience.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trainer 2 -->
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlzAGjfMVo61pagABA6oTfTseyIwf3h0kiXQ&s" 
+               class="card-img-top" alt="Trainer 2">
+          <div class="card-body">
+            <h5 class="card-title">Sofia Lim</h5>
+            <p class="card-text">Zumba and Dance Specialist with great energy and fun!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trainer 3 -->
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHKflRWXj9EgS3tGenOGteCPfMsq3sj8OQUQ&s" 
+               class="card-img-top" alt="Trainer 3">
+          <div class="card-body">
+            <h5 class="card-title">Ryan Lee</h5>
+            <p class="card-text">Personal Trainer focused on strength and body shaping.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-dark text-center text-light py-3">
+    <p class="mb-0">© <span id="year"></span> FitPro Studio</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

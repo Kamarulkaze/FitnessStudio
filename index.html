@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitPro Studio | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1571019613914-85f342c55f23?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      min-height: 20vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero h1,
+    .hero p {
+      color: black !important;
+      text-shadow: 1px 1px 3px white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🏋️ FitPro Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="trainers.html">Trainers</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Welcome to FitPro Studio</h1>
+      <p class="lead">Train • Sweat • Transform</p>
+      <a href="register.html" class="btn btn-warning btn-lg mt-3">Join a Free Trial</a>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section class="container py-5">
+    <h2 class="text-center mb-4">Our Programs</h2>
+    <div class="row g-4">
+      <!-- Yoga -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://t4.ftcdn.net/jpg/03/38/36/41/360_F_338364178_OUyHx230AI63ccHeWLaWSUB71LuUog53.jpg" class="card-img-top" alt="Yoga">
+          <div class="card-body">
+            <h5 class="card-title">Yoga</h5>
+            <p class="card-text">Relax your mind and body with our professional yoga sessions. Sesuai untuk semua peringkat umur.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zumba -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://media.istockphoto.com/id/485457582/photo/dance-fitness-gym-class.jpg?s=612x612&w=0&k=20&c=q9NEWFLkpYtDmJWtv6x-S-CXwj0co7_b6HgqTL7FkD8=" class="card-img-top" alt="Zumba">
+          <div class="card-body">
+            <h5 class="card-title">Zumba</h5>
+            <p class="card-text">Fun cardio dance to burn calories and boost your energy. Nikmati muzik sambil sihat!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Personal Training -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://media.istockphoto.com/id/972833328/photo/male-personal-trainer-helping-sportswoman-to-do-exercises-with-barbell-at-gym.jpg?s=612x612&w=0&k=20&c=5kIxaobVDjjDrYvv8qNB2lGJoBImzHvj-csu30o_lZY=" class="card-img-top" alt="Personal Training">
+          <div class="card-body">
+            <h5 class="card-title">Personal Training</h5>
+            <p class="card-text">One-on-one session with certified trainers to help you achieve your fitness goals effectively and safely.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-center text-light py-3">
+    <p class="mb-0">© <span id="year"></span> FitPro Studio | Team Kamarul & Friend </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
